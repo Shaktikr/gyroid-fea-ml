@@ -70,6 +70,11 @@ engineering stress and strain, and the geometric parameters of the specimen.
 
 Train/test split: 1750 / 750 rows, with 5-fold cross-validation.
 
+**What the scores mean:** the split is random over rows, so time steps from the same 25 Abaqus
+runs appear in both the training and the test set. The scores show how well each model
+interpolates within the five simulated geometries. They don't show how well it would predict a
+new geometry, which would need whole geometries held out.
+
 ## Results
 
 | Model | Test R² | MSE | MAE | CV mean | CV std |
